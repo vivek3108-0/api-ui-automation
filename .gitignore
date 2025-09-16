@@ -2,6 +2,9 @@
 # Playwright
 node_modules/
 /test-results/
-/playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# Keep sample report but ignore test-results
+playwright-report/data/
+playwright-report/trace/
